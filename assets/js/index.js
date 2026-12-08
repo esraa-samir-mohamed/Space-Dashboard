@@ -202,7 +202,6 @@ async function getData(url) {
 
   return await response.json();
 }
-
 function showSection(section) {
   sections.today.classList.add("hidden");
   sections.launches.classList.add("hidden");
@@ -210,7 +209,6 @@ function showSection(section) {
 
   section.classList.remove("hidden");
 }
-
 function activeLink(link) {
   var links = document.querySelectorAll(".nav-link");
 
@@ -427,7 +425,6 @@ function displayAllLaunches(launch) {
   var launches = "";
 
   var currentDate = new Date();
-  currentDate.setHours(0, 0, 0, 0);
 
   for (var i = 0; i < launch.length; i++) {
     var launchDate = new Date(launch[i].net);
